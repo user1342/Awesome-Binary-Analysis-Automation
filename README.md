@@ -97,6 +97,7 @@ Awesome Binary Analysis Automation is an amazing list for people who work in tak
 ## Function Comparison and Diffing
 
 - [FASER](https://github.com/br0kej/FASER) - Cross-Architecture Function Similarity Search Model.
+- [fnprint](https://github.com/1rhino2/fnprint) - Names functions in stripped binaries and patch-diffs vuln vs patched builds by microexecution rather than bytes or CFG.
 - [☆ Tweezer](https://github.com/user1342/tweezer) - Identifies unknown function names in binaries
 
 # Contributing
