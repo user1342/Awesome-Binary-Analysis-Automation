@@ -89,6 +89,7 @@ Awesome Binary Analysis Automation is an amazing list for people who work in tak
 - [DECAF](https://github.com/sycurelab/DECAF) - QEMU-based binary analysis platform.
 - [DeepState](https://github.com/trailofbits/deepstate) - Framework for symbolic execution and fuzzing engines.
 - [oss-fuzz-gen](https://github.com/google/oss-fuzz-gen) - LLM powered fuzzing via OSS-Fuzz.
+- [Capsulith](https://github.com/nazeeh111/Capsulith) - Packages selected ARM64 functions with their calling contracts and owned memory, then runs them in Node or a browser and inspects image output and memory.
 
 ## Binary Feature Extraction
 
